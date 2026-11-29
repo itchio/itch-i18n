@@ -188,7 +188,7 @@
     "new_tab.titles.buttons": "Wybierz jedno z poniższych:",
     "notification.download_reverted": "Zmieniono wersję {title} na {version}!",
     "notification.download_healed": "{title} zweryfikowano i naprawiono!",
-    "sandbox.setup.title": "konfiguracja piaskownicy itch",
+    "sandbox.setup.title": "Konfiguracja piaskownicy itch",
     "preferences.behavior.open_at_login": "Uruchom itcha przy starcie systemu",
     "preferences.behavior.open_as_hidden": "Uruchom w pasku zadań przy starcie aplikacji",
     "preferences.behavior.open_at_login.error": "Ustawienia autouruchamiania nie zostały zatwierdzone: {cause}",

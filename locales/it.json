@@ -103,7 +103,7 @@
     "sandbox.setup.linux.detail": "Cliccando su 'Procedi', si aprirà un popup per l'inserimento della password. Questo è necessario solo al primo avvio del sandbox, e la tua password non verrà mai visualizzata o salvata da itch.",
     "preferences.security": "Sicurezza & privacy",
     "preferences.security.sandbox.title": "Abilita sandbox itch",
-    "preferences.security.sandbox.description": "Il sandbox itch cercherà di evitare che i giochi da te installati possano arrecare danno o ottenere dati sensibili. Nonostante non garantisca totale sicurezza, avviare i giochi nel sandbox itch.io è molto più sicuro.",
+    "preferences.security.sandbox.description": "Il sandbox itch cercherà di evitare che i giochi da te installati possano arrecare danno o ottenere dati sensibili. Nonostante non garantisca totale sicurezza, avviare i giochi nel sandbox itch è molto più sicuro.",
     "preferences.behavior": "Comportamento",
     "preferences.behavior.close_to_tray": "Tieni aperta l'app quando chiudi la finestra",
     "preferences.language.auto": "Lingua del sistema ({language})",
