@@ -487,5 +487,20 @@
     "upload.status.failed": "Échoué",
     "upload.status.cancelled": "Annulé",
     "upload.dismiss": "Ignorer",
-    "upload.menu.view_project": "Voir la page du projet"
+    "upload.menu.view_project": "Voir la page du projet",
+    "upload.pick_channel": "Chaine",
+    "upload.select_zip": "Sélectionner un .zip",
+    "upload.cancel": "Annuler",
+    "upload.preview.source_size": "Source: {size}",
+    "upload.preview.deleted": "supprimé",
+    "upload.preview.new": "nouveau",
+    "upload.preview.modified": "modifié",
+    "butlerd.codes.19000": "{message}",
+    "filter_by.games.classification.all": "Tout les types de contenus",
+    "filter_by.games.classification.other": "Autre",
+    "collection.menu.delete": "Supprimer la collection...",
+    "collection.dialog.title": "Collections",
+    "collection.dialog.create": "Créer la collection “{title}”",
+    "collection.menu.new": "Nouvelle collection...",
+    "collection.edit.title_label": "Titre"
 }
