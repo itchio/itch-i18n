@@ -449,5 +449,6 @@
     "steam.dialog.will_remove": "Sera supprimé",
     "steam.dialog.will_update": "Sera mis à jours",
     "steam.dialog.mode_itch_hint": "Lance le jeu via itch, avec l'overlay Steam accessible. Cliquez pour passer au lancement direct de l'exécutable.",
-    "steam.dialog.saving_progress": "Sauvegarde à {completed} sur {total}…"
+    "steam.dialog.saving_progress": "Sauvegarde à {completed} sur {total}…",
+    "new_tab.jams": "Jams"
 }
