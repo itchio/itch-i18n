@@ -446,5 +446,6 @@
     "adopt_install.change_folder": "Changer...",
     "adopt_install.browse_location": "Ouvrir le dossier d'installation",
     "steam.dialog.will_add": "Sera ajouté",
-    "steam.dialog.will_remove": "Sera supprimé"
+    "steam.dialog.will_remove": "Sera supprimé",
+    "steam.dialog.will_update": "Sera mis à jours"
 }
