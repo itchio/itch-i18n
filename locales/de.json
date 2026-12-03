@@ -414,5 +414,7 @@
     "steam.dialog.not_installed": "Nicht installiert",
     "steam.dialog.no_changes": "Noch keine Änderungen",
     "steam.dialog.details.size": "Größe",
-    "steam.dialog.details.steam_root": "Steam-Ordner"
+    "steam.dialog.details.steam_root": "Steam-Ordner",
+    "steam.dialog.account": "Steam Konto",
+    "steam.dialog.account_unknown": "Unbekanntes Konto"
 }
