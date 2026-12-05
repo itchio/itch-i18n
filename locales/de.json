@@ -420,7 +420,7 @@
     "steam.dialog.not_installed_hint": "nicht installiert",
     "steam.dialog.summary_add": "{count} hinzufügen",
     "steam.dialog.summary_remove": "{count} entfernen",
-    "steam.dialog.save": "Spielstand",
+    "steam.dialog.save": "Speichern",
     "steam.dialog.saving": "Speichern…",
     "steam.dialog.details.user": "Steam Nutzer",
     "steam.dialog.details.file": "Datei",
