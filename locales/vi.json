@@ -54,5 +54,6 @@
     "prompt.logout_title": "Đăng xuất",
     "grid.item.buy_now": "Mua ngay",
     "docs.learn_more": "Tìm hiểu thêm",
-    "table.column.published": "Được phát hành"
+    "table.column.published": "Được phát hành",
+    "grid.item.running": "Đang chạy…"
 }
