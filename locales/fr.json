@@ -502,5 +502,8 @@
     "collection.dialog.title": "Collections",
     "collection.dialog.create": "Créer la collection “{title}”",
     "collection.menu.new": "Nouvelle collection...",
-    "collection.edit.title_label": "Titre"
+    "collection.edit.title_label": "Titre",
+    "manage_cave.launch_settings.sandbox.inactive": "Le bac à sable est désactivé par défaut, donc ces paramètres ne s'appliqueront pas sauf si le jeu demande à être en mode bac à sable.",
+    "prompt.self_update_failed.message": "La mise à jour ne peut pas être appliquée : {message}",
+    "manage_cave.launch_settings.sandbox.off": "Le bac à sable est désactivé pour ce jeu, donc ces paramètres ne s'appliqueront pas."
 }
