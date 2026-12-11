@@ -55,5 +55,7 @@
     "grid.item.buy_now": "Mua ngay",
     "docs.learn_more": "Tìm hiểu thêm",
     "table.column.published": "Được phát hành",
-    "grid.item.running": "Đang chạy…"
+    "grid.item.running": "Đang chạy…",
+    "grid.item.uninstall": "Gỡ cài đặt",
+    "grid.item.uninstalling": "Đang gỡ cài đặt…"
 }
