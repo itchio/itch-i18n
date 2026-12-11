@@ -48,7 +48,7 @@
     "download.reason.install": "để cài đặt",
     "download.started": "Đã bắt đầu",
     "grid.item.install_title": "Cài đặt {title}",
-    "collection.item_count": "{itemCount} vật phẩm",
+    "collection.item_count": "{itemCount, plural, one {# vật phẩm} other {# vật phẩm}}",
     "grid.item.update": "Cập nhật",
     "grid.item.open_debug_log": "Xem nhật kí hệ thống...",
     "prompt.logout_title": "Đăng xuất",
