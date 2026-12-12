@@ -343,5 +343,9 @@
     "send_feedback.final_thanks": "Σας ευχαριστούμε που στείλατε μια αναφορά, μας βοηθάει όλους!",
     "send_feedback.success.view_report": "Προβολή αναφοράς",
     "send_feedback.error.intro": "Λυπούμαστε, δεν μπορέσαμε να στείλουμε την αναφορά σας.",
-    "download.outcome.reinstalled": "επανεγκαταστήθηκε"
+    "download.outcome.reinstalled": "επανεγκαταστήθηκε",
+    "prompt.forget_session.title": "Ξεχάστε τη συνεδρία",
+    "send_feedback.send.secret_url": "Θα δημιουργηθεί μια κρυφή διεύθυνση URL για την αναφορά σας.",
+    "send_feedback.send.secret_url.feature_list.delete": "Διαγράψτε το εάν το αποφασίσετε.",
+    "plan_install.computing_space_requirements": "Απαιτήσεις υπολογιστικού χώρου"
 }
