@@ -347,5 +347,6 @@
     "prompt.forget_session.title": "Ξεχάστε τη συνεδρία",
     "send_feedback.send.secret_url": "Θα δημιουργηθεί μια κρυφή διεύθυνση URL για την αναφορά σας.",
     "send_feedback.send.secret_url.feature_list.delete": "Διαγράψτε το εάν το αποφασίσετε.",
-    "plan_install.computing_space_requirements": "Απαιτήσεις υπολογιστικού χώρου"
+    "plan_install.computing_space_requirements": "Απαιτήσεις υπολογιστικού χώρου",
+    "send_feedback.send.secret_url.feature_list.view": "Δείτε ό,τι βλέπουμε κι εμείς σχετικά με την αναφορά"
 }
