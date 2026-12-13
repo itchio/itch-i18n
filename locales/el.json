@@ -6,7 +6,7 @@
     "grid.item.downloading": "Λήψη…",
     "grid.item.install": "Εγκατάσταση",
     "grid.item.installing": "Εγκατάσταση…",
-    "grid.item.launch": "Παίξε",
+    "grid.item.launch": "Εκκίνηση",
     "grid.item.queued": "Σε ουρά",
     "grid.item.running": "Τρέχει…",
     "grid.item.uninstall": "Απεγκατάσταση",
@@ -719,5 +719,6 @@
     "login.action.login_with_itchio": "Σύνδεση με itch.io",
     "login.oauth.browser_opened": "Άνοιξε ένα παράθυρο περιηγητή για σύνδεση.",
     "login.oauth.browser_not_opened": "Δεν άνοιξε ο περιηγητής;",
-    "login.oauth.copy_url": "Αντιγραφή συνδέσμου"
+    "login.oauth.copy_url": "Αντιγραφή συνδέσμου",
+    "preferences.behavior.manual_game_updates": "Ερώτηση πριν ενημερωθεί οτιδήποτε"
 }
