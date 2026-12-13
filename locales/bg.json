@@ -674,5 +674,19 @@
     "manage_cave.launch_settings.launch_target.hint": "Какво да се стартира при натискане на бутона за Пускане. „По подразбиране“ избира вместо Вас, или пита, ако има няколко възможности.",
     "manage_cave.launch_settings.launch_target.detail_runner": "{path} · чрез {name}",
     "manage_cave.launch_settings.launch_target.not_found": "не е намерено",
-    "manage_cave.launch_settings.launch_target.stale": "Запазената цел за стартиране не е намерена в тази версия на играта, така че приложението ще избира по нормалния начин, докато не изберете друга цел."
+    "manage_cave.launch_settings.launch_target.stale": "Запазената цел за стартиране не е намерена в тази версия на играта, така че приложението ще избира по нормалния начин, докато не изберете друга цел.",
+    "login.action.login_with_itchio": "Вписване с itch.io",
+    "login.action.login_with_password": "Вписване с парола",
+    "login.oauth.browser_opened": "Отворен е прозорец на браузъра, чрез който да се впишете.",
+    "login.oauth.browser_not_opened": "Браузърът не се ли отвори?",
+    "login.oauth.copy_url": "Копиране на адреса",
+    "login.oauth.paste_code": "Ако връзката не работи, поставете кода за удостоверяване по-долу:",
+    "login.oauth.error.no_pending_login": "Заявката за вписване превиши определеното за нея време. Започнете вписването наново.",
+    "preferences.install_location.size_not_available": "Не е налично",
+    "upload.new_channel_placeholder": "+ нов канал (напр. win-64, linux, mac)",
+    "upload.user_version_placeholder": "напр. 1.2.3",
+    "upload.hidden_on_creation_hint": "Когато това е избрано, новият канал ще бъде създаден скрит. Той няма да се вижда нито на страницата на проекта Ви, нито при файловете за сваляне, докато не го направите видим от таблото на itch.io. Последващите изпращания към този канал няма да го направят видим — само Вие може да промените това.",
+    "upload.pick_folder_title": "Изберете папка за изпращане",
+    "upload.pick_zip_title": "Изберете .zip за изпращане",
+    "upload.zip_filter_name": "Архиви"
 }
