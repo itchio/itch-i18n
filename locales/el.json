@@ -343,7 +343,7 @@
     "send_feedback.final_thanks": "Σας ευχαριστούμε που στείλατε μια αναφορά, μας βοηθάει όλους!",
     "send_feedback.success.view_report": "Προβολή αναφοράς",
     "send_feedback.error.intro": "Λυπούμαστε, δεν μπορέσαμε να στείλουμε την αναφορά σας.",
-    "download.outcome.reinstalled": "επανεγκαταστήθηκε",
+    "download.outcome.reinstalled": "επανεγκαταστάθηκε",
     "prompt.forget_session.title": "Ξεχάστε τη συνεδρία",
     "send_feedback.send.secret_url": "Θα δημιουργηθεί μια κρυφή διεύθυνση URL για την αναφορά σας.",
     "send_feedback.send.secret_url.feature_list.delete": "Διαγράψτε το εάν το αποφασίσετε.",
@@ -715,5 +715,9 @@
     "log.open_file.action": "Άνοιγμα αρχείου...",
     "login.captcha_unsupported.title": "Απαιτείται Captcha",
     "login.captcha_unsupported.message": "Το itch.io απαιτεί captcha για τη συνέχεια αυτής της σύνδεσης, το οποίο δεν υποστηρίζεται από την εφαρμογή.",
-    "search.results.bundles": "Δεσμίδες"
+    "search.results.bundles": "Δεσμίδες",
+    "login.action.login_with_itchio": "Σύνδεση με itch.io",
+    "login.oauth.browser_opened": "Άνοιξε ένα παράθυρο περιηγητή για σύνδεση.",
+    "login.oauth.browser_not_opened": "Δεν άνοιξε ο περιηγητής;",
+    "login.oauth.copy_url": "Αντιγραφή συνδέσμου"
 }
