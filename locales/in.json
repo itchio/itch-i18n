@@ -275,5 +275,6 @@
     "prompt.confirm_quit.message": "Semua game dan aplikasi yang berjalan akan ditutup.",
     "prompt.action.back": "Kembali",
     "bundle.info.acquired": "Didapatkan",
-    "grid.item.queueing": "Mengantri…"
+    "grid.item.queueing": "Mengantri…",
+    "steam.dialog.remove_all": "Hapus semua"
 }
