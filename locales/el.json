@@ -675,7 +675,7 @@
     "upload.expanded.cancelled": "Ακυρώθηκε",
     "upload.progress.phase.preparing": "Προετοιμασία",
     "upload.progress.phase.diffing": "Σύγκριση αρχείων",
-    "upload.progress.phase.uploading": "Μεταφόρτωση",
+    "upload.progress.phase.uploading": "Μεταφορτώνεται",
     "upload.progress.phase.finishing": "Ολοκλήρωση",
     "upload.progress.read": "Ανάγνωση",
     "upload.progress.uploaded": "Μεταφορτώθηκαν",
