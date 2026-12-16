@@ -413,7 +413,7 @@
     "login.action.login_with_password": "Σύνδεση με κωδικό",
     "login.oauth.paste_code": "Αν ο σύνδεσμος δεν λειτουργεί, επικολλήστε τον κωδικό εξουσιοδότησης παρακάτω:",
     "login.oauth.error.no_pending_login": "Αυτό το αίτημα σύνδεσης έχει λήξει. Ξεκινήστε τη σύνδεση ξανά.",
-    "login.status.antivirus_warning": "Το αντιιικό λογισμικό ενδέχεται να επηρεάσει το itch.",
+    "login.status.antivirus_warning": "Ένα λογισμικό antivirus μπορεί να επηρεάζει το itch.",
     "login.captcha_unsupported.detail": "Παρακαλούμε χρησιμοποιήστε το κουμπί <strong>Σύνδεση με το itch.io</strong> για να συνδεθείτε μέσω του περιηγητή σας αντ' αυτού.",
     "new_tab.jams": "Μαραθώνιοι",
     "notification.download_verified": "Το {title} επαληθεύτηκε, δεν απαιτούνται διορθώσεις!",
