@@ -249,7 +249,7 @@
     "preferences.proxy_server_address": "HTTPS Proxy",
     "preferences.advanced.components": "Εξαρτήματα",
     "browser.open_devtools": "Άνοιγμα εργαλείων Αναπτυκτή",
-    "grid.item.open_file_location.osx": "Άνοιγμα στο Finder",
+    "grid.item.open_file_location.osx": "Εμφάνιση στο Finder",
     "grid.item.open_title": "Άνοιγμα {title}",
     "grid.item.launch_title": "Εκκίνηση {title}",
     "grid.item.install_title": "Εγκατάσταση {title}",
