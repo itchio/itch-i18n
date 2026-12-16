@@ -247,7 +247,7 @@
     "prompt.action.quit_and_close_all": "Έξοδος και κλείσιμο όλων",
     "prompt.confirm_quit.title": "Είστε σίγουρος/η ότι θέλετε να φύγετε;",
     "preferences.proxy_server_address": "HTTPS Proxy",
-    "preferences.advanced.components": "Στοιχεία",
+    "preferences.advanced.components": "Εξαρτήματα",
     "browser.open_devtools": "Άνοιγμα εργαλείων Αναπτυκτή",
     "grid.item.open_file_location.osx": "Άνοιγμα στο Finder",
     "grid.item.open_title": "Άνοιγμα {title}",
